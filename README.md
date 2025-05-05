@@ -10,7 +10,7 @@ https://www.kaggle.com/datasets/pablomonleon/311-service-requests-nyc
 ### Objective
 - To perform data preparation, initial analysis and data exploration on the CSR dataset.
 
-### Prcoess
+### Process
 _Refer to [process.html](process.html)_
 
 Covers:
